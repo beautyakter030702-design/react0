@@ -1,0 +1,80 @@
+.banner {
+    width: 1200px;
+    height: 628px;
+
+    /* Background image */
+    background-image: url('public/jklas.png');
+    background-size: cover;
+    /* Makes image cover entire banner */
+    background-position: center;
+    /* Centers the image */
+    background-repeat: no-repeat;
+    /* Avoids repeating */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: "Arial", sans-serif;
+    color: #0c0b0b;
+    /* White text for contrast */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+    /* Makes text readable */
+    border-radius: 10px;
+    /* Optional rounded corners */
+    padding: 40px;
+}
+
+.banner-header h1 {
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.banner-header .subtitle {
+    font-size: 28px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.banner-content h2 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.banner-content ul {
+    list-style: none;
+    /* remove default bullets */
+    padding-left: 0;
+}
+
+.banner-content ul li {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.banner-content ul li .icon {
+    color: #ff69b4;
+    /* pink for beauty theme */
+    margin-right: 15px;
+    font-size: 28px;
+}
+
+.banner-footer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.banner-footer .logo {
+    width: 80px;
+    height: auto;
+}
+
+.banner-footer p {
+    font-size: 20px;
+    color: lab(3.09% 0.28 0.1);
+}
